@@ -1,0 +1,17 @@
+#### Dependencies:
+To make **Brackets - NodeJS integration** work you'll need nodejs, npm and mocha installed in your system:
+
+- **Windows**: [Nodejs and NPM for Windows](https://nodejs.org/en/download/)
+- **Mac OS X**: [Nodejs and NPM for Mac](https://nodejs.org/en/download/package-manager/#osx)
+- **GNU/Linux**: [Nodejs and NPM for Debian/Ubuntu](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+- **Mocha for all systems**:
+   ```
+   npm install mocha -g
+   ```
+- **Gulp for all systems**:
+   ```
+   npm install gulp -g
+   ```
+
+#### Extension installation:
+To install latest release of **Brackets - NodeJS integration** use the built-in Brackets Extension Manager which downloads the extension from the [extension registry](https://brackets-registry.aboutweb.com/).
