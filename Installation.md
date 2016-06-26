@@ -15,3 +15,10 @@ To make **Brackets - NodeJS integration** work you'll need nodejs, npm and mocha
 
 #### Extension installation:
 To install latest release of **Brackets - NodeJS integration** use the built-in Brackets Extension Manager which downloads the extension from the [extension registry](https://brackets-registry.aboutweb.com/).
+
+#### Known issues
+
+##### Error: /bin/sh: npm: command not found (on OSX for homebrew users)
+
+- manual install
+- add PATH to your bash profile: PATH=$PATH:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin:/usr/local/git/bin:/usr/local/sbin:/usr/local/bin
