@@ -20,5 +20,9 @@ To install latest release of **Brackets - NodeJS integration** use the built-in 
 
 ##### Error: /bin/sh: npm: command not found (on OSX for homebrew users)
 
-- manual installation: Open the extension folder (Help -> Show Extension Folder), go to brackets-nodejs-integration folder, open it on the terminal/prompt and run "npm install".
 - add PATH to npm binary setting: Open brackets-nodejs-integration via main menu "NodeJS-> Settings..." and save under npm binary the global path:  `PATH=$PATH:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin:/usr/local/git/bin:/usr/local/sbin:/usr/local/bin && npm`
+
+or
+
+- manual installation: Open the extension folder (Help -> Show Extension Folder), go to brackets-nodejs-integration folder, open it on the terminal/prompt and run "npm install".
+
